@@ -1,0 +1,19 @@
+{
+  "name": "type-checker",
+  "version": "1.0.0",
+  "description": "Type checker implementations for PLT learning",
+  "main": "src/stlc.ts",
+  "scripts": {
+    "stlc": "npx ts-node src/stlc.ts",
+    "hm": "npx ts-node src/hindley-milner.ts",
+    "test": "npx ts-node src/stlc.ts && npx ts-node src/hindley-milner.ts"
+  },
+  "keywords": ["type-checker", "plt", "hindley-milner", "stlc"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
